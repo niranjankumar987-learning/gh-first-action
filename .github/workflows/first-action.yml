@@ -1,0 +1,11 @@
+name: First workflow
+on: workflow_dispatch
+jobs:
+  first-job:
+    runs-on: macos-15
+    steps:
+      - name: Print greetings
+        run: echo "Hello World"
+      - name: Print good bye
+        run: Done bye
+  
